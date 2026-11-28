@@ -1,0 +1,7 @@
+/.env
+/.env.*
+/node_modules/
+/qa-local/
+*.sqlite
+*.sqlite3
+*.log
