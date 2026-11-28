@@ -13,7 +13,7 @@ async function openStore() {
     const [{ startPlaygroundWeb }, plugin, assets, coreLanguage, pluginLanguage] = await Promise.all([
       import('https://playground.wordpress.net/client/index.js'),
       bytes('/assets/woocommerce.11.3.1.zip'),
-      bytes('/assets/nam-studio-assets.zip'),
+      bytes('/assets/nam-studio-assets.zip?v=b6267e20'),
       bytes('/assets/wordpress-vi.zip'),
       bytes('/assets/woocommerce-vi.zip'),
     ]);
