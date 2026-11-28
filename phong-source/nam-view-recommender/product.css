@@ -1,0 +1,19 @@
+#nam-view-recommendations[hidden],
+.nvr-replaced-related[hidden] {
+    display: none !important;
+}
+
+.nvr-recommendations {
+    clear: both;
+}
+
+.nvr-card-link {
+    display: block;
+    height: 100%;
+    padding-bottom: 14px;
+}
+
+.nvr-card-link:focus-visible {
+    outline: 2px solid #1a6257;
+    outline-offset: -2px;
+}

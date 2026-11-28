@@ -1,4 +1,4 @@
-export function buildBlueprint(plugin, assets, coreLanguage, pluginLanguage) {
+export function buildBlueprint(plugin, assets, coreLanguage, pluginLanguage, recommender) {
 return {
         landingPage: '/',
         preferredVersions: { php: '8.4', wp: '7.1' },
@@ -17,6 +17,7 @@ return {
           { step: 'unzip', zipFile: { resource: 'literal', name: 'wordpress-vi.zip', contents: coreLanguage }, extractToPath: '/wordpress/wp-content/languages' },
           { step: 'unzip', zipFile: { resource: 'literal', name: 'woocommerce-vi.zip', contents: pluginLanguage }, extractToPath: '/wordpress/wp-content/languages/plugins' },
           { step: 'runPHP', code: "<?php require '/tmp/nam-studio/seed-online.php';" },
+          { step: 'installPlugin', pluginData: { resource: 'literal', name: 'nam-view-recommender.zip', contents: recommender }, options: { activate: true } },
         ],
 };
 }
