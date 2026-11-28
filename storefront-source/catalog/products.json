@@ -1,0 +1,206 @@
+[
+  {
+    "sku": "NAM001",
+    "name": "Áo thun cổ tròn xám",
+    "slug": "ao-thun-co-tron-xam",
+    "category": "Áo thun",
+    "category_slug": "ao-thun",
+    "price": 159000,
+    "stock": 20,
+    "short_description": "Áo cổ tròn màu xám, tay ngắn. Sản phẩm mẫu.",
+    "description": "Tông xám trung tính và dáng cổ tròn phù hợp để phối cùng quần jeans hoặc khoác ngoài bằng hoodie. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo thun",
+      "Xám"
+    ],
+    "image_local": "images/NAM001.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/tshirt-2.jpg"
+  },
+  {
+    "sku": "NAM002",
+    "name": "Áo thun cổ tim đỏ san hô",
+    "slug": "ao-thun-co-tim-do-san-ho",
+    "category": "Áo thun",
+    "category_slug": "ao-thun",
+    "price": 169000,
+    "stock": 20,
+    "short_description": "Áo tay ngắn màu đỏ san hô với đường cổ chữ V. Sản phẩm mẫu.",
+    "description": "Đường cổ chữ V tạo điểm nhấn trên thân áo trơn, có thể phối cùng quần màu trung tính. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo thun",
+      "Đỏ san hô"
+    ],
+    "image_local": "images/NAM002.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/vneck-tee-2.jpg"
+  },
+  {
+    "sku": "NAM003",
+    "name": "Áo polo xanh dương nhạt",
+    "slug": "ao-polo-xanh-duong-nhat",
+    "category": "Áo thun",
+    "category_slug": "ao-thun",
+    "price": 219000,
+    "stock": 20,
+    "short_description": "Áo polo xanh dương nhạt, cổ bẻ và hàng nút trước. Sản phẩm mẫu.",
+    "description": "Thiết kế cổ bẻ phù hợp với cách phối gọn gàng cùng quần dài hoặc quần shorts. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo thun",
+      "Xanh dương nhạt"
+    ],
+    "image_local": "images/NAM003.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/polo-2.jpg"
+  },
+  {
+    "sku": "NAM004",
+    "name": "Áo thun tay dài xanh bạc hà",
+    "slug": "ao-thun-tay-dai-xanh-bac-ha",
+    "category": "Áo thun",
+    "category_slug": "ao-thun",
+    "price": 199000,
+    "stock": 20,
+    "short_description": "Áo cổ tròn tay dài với màu xanh bạc hà. Sản phẩm mẫu.",
+    "description": "Thân áo trơn kết hợp đường tay dài, có thể mặc riêng hoặc phối theo lớp. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo thun",
+      "Xanh bạc hà"
+    ],
+    "image_local": "images/NAM004.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/long-sleeve-tee-2.jpg"
+  },
+  {
+    "sku": "NAM005",
+    "name": "Áo khoác hoodie xanh dương có hình in",
+    "slug": "ao-khoac-hoodie-xanh-duong-co-hinh-in",
+    "category": "Áo khoác",
+    "category_slug": "ao-khoac",
+    "price": 329000,
+    "stock": 20,
+    "short_description": "Hoodie xanh dương nhạt, có mũ và hình mặt cười ở ngực. Sản phẩm mẫu.",
+    "description": "Mũ dây rút và họa tiết tròn ở giữa thân trước tạo điểm nhấn cho kiểu áo chui đầu. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo khoác",
+      "Xanh dương nhạt"
+    ],
+    "image_local": "images/NAM005.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-logo-2.jpg"
+  },
+  {
+    "sku": "NAM006",
+    "name": "Áo khoác hoodie xám túi trước",
+    "slug": "ao-khoac-hoodie-xam-tui-truoc",
+    "category": "Áo khoác",
+    "category_slug": "ao-khoac",
+    "price": 309000,
+    "stock": 20,
+    "short_description": "Hoodie xám với mũ dây rút và túi trước. Sản phẩm mẫu.",
+    "description": "Kiểu áo chui đầu có túi liền ở thân trước, phối được với áo thun và quần màu trung tính. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo khoác",
+      "Xám"
+    ],
+    "image_local": "images/NAM006.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-pocket-2.jpg"
+  },
+  {
+    "sku": "NAM007",
+    "name": "Áo khoác hoodie khóa kéo xanh bạc hà",
+    "slug": "ao-khoac-hoodie-khoa-keo-xanh-bac-ha",
+    "category": "Áo khoác",
+    "category_slug": "ao-khoac",
+    "price": 359000,
+    "stock": 20,
+    "short_description": "Hoodie xanh bạc hà với khóa kéo dọc thân trước. Sản phẩm mẫu.",
+    "description": "Khóa kéo trước và mũ dây rút tạo dáng áo khoác có thể mặc mở khi phối cùng áo thun. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Áo khoác",
+      "Xanh bạc hà"
+    ],
+    "image_local": "images/NAM007.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/hoodie-with-zipper-2.jpg"
+  },
+  {
+    "sku": "NAM008",
+    "name": "Mũ lưỡi trai vàng nhạt",
+    "slug": "mu-luoi-trai-vang-nhat",
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "price": 129000,
+    "stock": 20,
+    "short_description": "Mũ lưỡi trai màu vàng nhạt, có vành cong. Sản phẩm mẫu.",
+    "description": "Các đường ghép múi hiện rõ trên thân mũ, phù hợp với cách phối đơn giản cùng áo thun trơn. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Phụ kiện",
+      "Vàng nhạt"
+    ],
+    "image_local": "images/NAM008.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/cap-2.jpg"
+  },
+  {
+    "sku": "NAM009",
+    "name": "Mũ beanie đỏ san hô",
+    "slug": "mu-beanie-do-san-ho",
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "price": 119000,
+    "stock": 20,
+    "short_description": "Mũ beanie đỏ san hô có vành gập. Sản phẩm mẫu.",
+    "description": "Vành gập có nhãn vuông nhỏ ở phía trước. Sắc đỏ san hô là điểm nhấn khi phối cùng áo màu xám. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Phụ kiện",
+      "Đỏ san hô"
+    ],
+    "image_local": "images/NAM009.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/beanie-2.jpg"
+  },
+  {
+    "sku": "NAM010",
+    "name": "Mũ beanie xanh dương có hình mặt cười",
+    "slug": "mu-beanie-xanh-duong-co-hinh-mat-cuoi",
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "price": 139000,
+    "stock": 20,
+    "short_description": "Mũ beanie xanh dương với họa tiết mặt cười. Sản phẩm mẫu.",
+    "description": "Họa tiết tròn nằm ở giữa vành gập, có thể phối cùng hoodie hoặc áo thun tông trung tính. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Phụ kiện",
+      "Xanh dương"
+    ],
+    "image_local": "images/NAM010.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/beanie-with-logo-1.jpg"
+  },
+  {
+    "sku": "NAM011",
+    "name": "Thắt lưng nâu nhạt khóa vuông",
+    "slug": "that-lung-nau-nhat-khoa-vuong",
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "price": 159000,
+    "stock": 20,
+    "short_description": "Thắt lưng nâu nhạt với mặt khóa vuông. Sản phẩm mẫu.",
+    "description": "Dây màu nâu nhạt có hàng lỗ chỉnh độ dài và mặt khóa góc cạnh, phù hợp khi phối với quần jeans hoặc quần chinos. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Phụ kiện",
+      "Nâu nhạt"
+    ],
+    "image_local": "images/NAM011.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/belt-2.jpg"
+  },
+  {
+    "sku": "NAM012",
+    "name": "Kính râm gọng đen",
+    "slug": "kinh-ram-gong-den",
+    "category": "Phụ kiện",
+    "category_slug": "phu-kien",
+    "price": 179000,
+    "stock": 20,
+    "short_description": "Kính râm gọng đen với tròng màu tối. Sản phẩm mẫu.",
+    "description": "Gọng dáng chữ nhật bo góc tạo điểm nhấn khi phối với trang phục tông sáng. Đây là sản phẩm mẫu dùng để minh họa danh mục NAM Studio. Giá và tồn kho phục vụ thử nghiệm.",
+    "tags": [
+      "Phụ kiện",
+      "Đen"
+    ],
+    "image_local": "images/NAM012.jpg",
+    "image_source": "https://woocommercecore.mystagingwebsite.com/wp-content/uploads/2017/12/sunglasses-2.jpg"
+  }
+]
