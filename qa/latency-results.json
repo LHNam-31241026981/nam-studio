@@ -1,0 +1,97 @@
+{
+  "captured_at_utc": "2026-11-26T02:05:39.591Z",
+  "runtime": {
+    "wordpress": "7.1.5",
+    "woocommerce": "11.3.1",
+    "php": "8.4.27",
+    "sqlite": "3.51.0",
+    "theme": "NAM Studio",
+    "plugin": "1.1.0",
+    "history_rows_at_start": 36,
+    "history_rows_last_30_days_at_start": 23,
+    "products": 12,
+    "history_rows_at_end": 64
+  },
+  "protocol": {
+    "target_sku": "NAM001",
+    "returning_session_seed_sku": "NAM006",
+    "measured": "Sequential HTTP POST nvr_view on loopback, from fetch dispatch through parsed JSON response, including WordPress, SQLite, AJAX response generation, and HTML markup generation.",
+    "excluded": "Runtime boot, setup and seeding, page GET, browser rendering, interaction-event requests, warmups, Internet transport.",
+    "request_order": "Alternating branch order per round. A fresh guest session for each fallback request and the same seeded guest session for personalized requests.",
+    "warmups_per_branch": 2,
+    "samples_per_branch": 20,
+    "percentile_method": "Nearest rank: sort ascending and use one-based rank ceil(0.95 * n)."
+  },
+  "fallback": {
+    "n": 20,
+    "median_ms": 3569.457,
+    "p95_ms": 6535,
+    "mean_ms": 3887.309,
+    "min_ms": 3394.12,
+    "max_ms": 6789.277,
+    "samples_ms": [
+      3832.324,
+      3565.183,
+      3941.416,
+      3648.495,
+      3414.955,
+      6789.277,
+      3461.689,
+      3476.297,
+      3556.257,
+      3614.813,
+      3675.542,
+      3541.061,
+      3668.005,
+      6535,
+      3394.12,
+      3473.482,
+      3573.731,
+      3468.91,
+      3476.288,
+      3639.335
+    ],
+    "modes": [
+      "fallback"
+    ],
+    "returned_products": [
+      4
+    ]
+  },
+  "personalized": {
+    "n": 20,
+    "median_ms": 3600.612,
+    "p95_ms": 4639.289,
+    "mean_ms": 3744.104,
+    "min_ms": 3473.247,
+    "max_ms": 4673.223,
+    "samples_ms": [
+      3653.102,
+      3627.532,
+      3669.797,
+      3555.289,
+      3473.247,
+      4570.536,
+      3576.79,
+      3563.253,
+      3574.145,
+      3661.146,
+      3697.266,
+      3515.489,
+      3535.334,
+      4673.223,
+      3559.475,
+      3514.881,
+      3624.434,
+      3547.551,
+      4639.289,
+      3650.307
+    ],
+    "modes": [
+      "personalized"
+    ],
+    "returned_products": [
+      4
+    ]
+  }
+}

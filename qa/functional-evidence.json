@@ -1,0 +1,133 @@
+{
+  "started_at_utc": "2026-11-26T02:03:13.199Z",
+  "functional": [
+    {
+      "id": "TC-04",
+      "result": "PASS",
+      "path": "HTTP + SQLite",
+      "repeated_requests": 2,
+      "row_delta": 1,
+      "guest_source_row_delta": 1,
+      "latest_viewed_at_utc": "2026-11-26 02:03:32"
+    },
+    {
+      "id": "TC-01",
+      "result": "PASS",
+      "path": "HTTP",
+      "source": "NAM001",
+      "sequence": [
+        "NAM001",
+        "NAM006",
+        "NAM012",
+        "NAM001"
+      ],
+      "first": {
+        "status": 200,
+        "mode": "fallback",
+        "skus": [
+          "NAM002",
+          "NAM003",
+          "NAM004",
+          "NAM006"
+        ]
+      },
+      "final": {
+        "status": 200,
+        "mode": "personalized",
+        "skus": [
+          "NAM006",
+          "NAM012",
+          "NAM002",
+          "NAM003"
+        ]
+      }
+    },
+    {
+      "id": "TC-02",
+      "result": "PASS",
+      "path": "HTTP",
+      "source": "NAM001",
+      "separate_guest_session": true,
+      "result_list": {
+        "status": 200,
+        "mode": "fallback",
+        "skus": [
+          "NAM002",
+          "NAM003",
+          "NAM004",
+          "NAM006"
+        ]
+      }
+    },
+    {
+      "id": "TC-03",
+      "result": "PASS",
+      "path": "HTTP + SQLite",
+      "http_statuses": {
+        "missing_product_id": 403,
+        "product_id_not_integer": 403,
+        "missing_token": 403
+      },
+      "history_row_delta": 0
+    },
+    {
+      "id": "TC-05",
+      "result": "PASS",
+      "path": "PHP + SQLite, fixed clock fixture",
+      "offsets_seconds": [
+        0,
+        29,
+        30
+      ],
+      "write_counts": [
+        1,
+        0,
+        1
+      ],
+      "utc_rows": [
+        "2026-11-26 08:00:00",
+        "2026-11-26 08:00:30"
+      ]
+    },
+    {
+      "id": "TC-06",
+      "result": "PASS",
+      "path": "PHP + SQLite, temporary WooCommerce products",
+      "k": 12,
+      "valid": {
+        "eligible": true,
+        "returned": true
+      },
+      "draft": {
+        "eligible": false,
+        "returned": false
+      },
+      "hidden": {
+        "eligible": false,
+        "returned": false
+      },
+      "out_of_stock": {
+        "eligible": false,
+        "returned": false
+      },
+      "password_protected": {
+        "eligible": false,
+        "returned": false
+      },
+      "source_returned": false,
+      "returned_count": 12,
+      "unique_count": 12,
+      "catalog_after_cleanup": 12
+    }
+  ],
+  "environment": {
+    "wordpress": "7.1.5",
+    "woocommerce": "11.3.1",
+    "php": "8.4.27",
+    "sqlite": "3.51.0",
+    "theme": "NAM Studio",
+    "plugin": "1.1.0",
+    "catalog_total": 12
+  },
+  "completed_at_utc": "2026-11-26T02:05:04.768Z"
+}
